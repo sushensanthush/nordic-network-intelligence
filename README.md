@@ -36,7 +36,7 @@ Network teams often jump between device counters, latency tools, incident notes 
 
 ![Dashboard on desktop](docs/images/dashboard-desktop.png)
 
-![Dashboard on mobile](docs/images/dashboard-mobile.png)
+<!-- ![Dashboard on mobile](docs/images/dashboard-mobile.png) -->
 
 ## Architecture
 
